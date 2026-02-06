@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta de Aniversario</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            position: relative;
+        }
+
+        .envelope {
+            width: 300px;
+            height: 200px;
+            background-color: #ffe4e1;
+            position: relative;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .envelope:hover {
+            transform: scale(1.05);
+        }
+
+        .envelope-front {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #ffe4e1;
+            border: 2px solid #ff69b4;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            color: #ff69b4;
+        }
+
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background-color: #ffb6c1;
+            clip-path: polygon(0 0, 50% 100%, 100% 0);
+            z-index: 1;
+        }
+
+        .envelope-details {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            height: 40px;
+            border-top: 2px solid #ff69b4;
+            border-bottom: 2px solid #ff69b4;
+        }
+
+        .letter {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            height: 80%;
+            background-color: white;
+            border: 1px solid #ccc;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-y: auto;
+            z-index: 1000;
+        }
+
+        .letter h1 {
+            color: #ff69b4;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .letter p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .letter img {
+            display: block;
+            max-width: 100%;
+            margin: 30px auto;
+            border: 5px solid #ff69b4;
+            border-radius: 10px;
+        }
+
+        .close-button {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 24px;
+            cursor: pointer;
+            color: #ff69b4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="envelope" id="envelope" onclick="showLetter()">
+            <div class="envelope-front">Para ti</div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-details"></div>
+        </div>
+    </div>
+
+    <div class="letter" id="letter">
+        <span class="close-button" onclick="hideLetter()">&times;</span>
+        <h1>Feliz dia de San Valentin</h1>
+        <p>Edris...</p>
+<p>Edris...</p>
+<p>Edris...</p>
+
+<p>¿ Que te puedo decir ? ...</p>
+<p>Ya te lo he dicho todo ... Ya no se cómo más decirte que eres importante , almenos no se hacerlo sin parecer repetitivo o monótono... Pero lo voy a intentar:</p>
+
+<p>Cuando se trata de ti , todo es poco...</p>
+
+<p>Creo que nunca me había esfrozado tanto por mantener cerca una persona</p>
+<p>Y es curioso porque antes me esfrozaba para alejar a las personas ...</p>
+
+<p>Contigo todo ha sido un aprendizaje , el hecho de tener a alguien al lado que siente con tanta intensidad , me ha enseñado que cada acción , cada palabra o cada gesto , por más pequeño o pequeña que sea ...</p>
+<p>También puede tener grandes consecuencias , como llegar a lastimar a una persona.</p>
+
+<p>Contigo he aprendido a ser yo mismo sin miedo a que digan los demás...</p>
+<p>Aprendí a ver la vida como una fiesta , pero también a verla con seriedad cuando es necesario...</p>
+
+<p>Me volví blando , nunca había sido tan pegajoso antes de conocerte a ti ...</p>
+<p>Ahora mismo , mientras escribo esto , me estoy riendo ...</p>
+<p>Me estoy riendo de las casualidades de la vida ...</p>
+
+<p>Pase de , verte de lejos , a escribirte esto para el 14 de febrero ...</p>
+
+<p>Pase de verte de lejos , a verte sentada en la sala de mi casa , a verte acostada en la cama de mi cuarto , a reírme contigo , a verte llorando , a conocer a una mujer tan maravillosa como lo eres tú...</p>
+
+<p>Si algo se , es que no quiero que solo seas un recuerdo ...</p>
+<p>Quiero que seas presente y futuro, quiero que cuando me ría , estés ahí , al igual que cuando llores , yo este ahí...</p>
+
+<p>Creo que ya no conoceré a alguien más así como tú ...</p>
+<p>Capaz de hacerme sonreír con una sola mirada...</p>
+
+<p>Quiero pensar que serás para toda la vida , pero no lo sé , así que ... Por el tiempo que sea necesario , prometo hacerte sentir especial</p>
+
+<p>FELIZ FIA DE SAN VALENTÍN 🫶🏻✨🥹</p>
+<p>ERES MUY IMPORTANTE PARA MI😘🫶🏻</p>
+        <img src="img/Amor y Amistad.jpeg" alt="TALIANA">
+    </div>
+
+    <audio id="backgroundMusic" loop>
+        <source src="sound/Santiago Cruz - Y Si Te Quedas, qué_ (Official Video).mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        function showLetter() {
+            document.getElementById('letter').style.display = 'block';
+            document.getElementById('backgroundMusic').play();
+        }
+
+        function hideLetter() {
+            document.getElementById('letter').style.display = 'none';
+            document.getElementById('backgroundMusic').pause();
+            document.getElementById('backgroundMusic').currentTime = 0;
+        }
+    </script>
+</body>
+</html>
